@@ -44,6 +44,18 @@ export interface FaqItem {
   answer: string;
 }
 
+export interface CrmStageItem {
+  name: string;
+  price: string;
+  active?: boolean;
+  win?: boolean;
+}
+
+export interface CrmStage {
+  label: string;
+  items: CrmStageItem[];
+}
+
 export const LANDING_DATA = {
   brand: {
     name: "ROOTGEST",
@@ -101,7 +113,7 @@ export const LANDING_DATA = {
         { label: "CONTACTADO", items: [{ name: "Villa Norte", price: "Hoy 16:30" }] },
         { label: "VISITA AGENDADA", items: [{ name: "Ático Park", price: "$610k", active: true }] },
         { label: "CERRADO", items: [{ name: "Casa Lago", price: "Ganado", win: true }] },
-      ],
+      ] as CrmStage[],
     },
     technicalSheet: {
       title: "Ficha Técnica Inteligente",
