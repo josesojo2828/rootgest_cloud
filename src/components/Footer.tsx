@@ -1,6 +1,6 @@
 "use client";
 
-import { Building2, ArrowUpRight, Instagram, Linkedin, Twitter } from "lucide-react";
+import { Building2, ArrowUpRight, Globe, Share2 } from "lucide-react";
 import { LANDING_DATA } from "@/data/landingData";
 
 export default function Footer() {
@@ -82,23 +82,16 @@ export default function Footer() {
             <a
               href="#footer"
               className="grid size-10 place-items-center rounded-xl border border-white/15 hover:border-[var(--gold)] hover:text-[var(--gold)] transition-colors"
-              aria-label="Instagram"
+              aria-label="Sitio Web"
             >
-              <Instagram className="size-4" />
+              <Globe className="size-4" />
             </a>
             <a
               href="#footer"
               className="grid size-10 place-items-center rounded-xl border border-white/15 hover:border-[var(--gold)] hover:text-[var(--gold)] transition-colors"
-              aria-label="LinkedIn"
+              aria-label="Compartir"
             >
-              <Linkedin className="size-4" />
-            </a>
-            <a
-              href="#footer"
-              className="grid size-10 place-items-center rounded-xl border border-white/15 hover:border-[var(--gold)] hover:text-[var(--gold)] transition-colors"
-              aria-label="Twitter"
-            >
-              <Twitter className="size-4" />
+              <Share2 className="size-4" />
             </a>
           </div>
         </div>
